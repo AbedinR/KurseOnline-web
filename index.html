@@ -3,58 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KurseOnline - Ballina</title>
+  <title>Kurse Online - Ballina</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="koka">
-    <div class="kontenieri nav-kryesor">
-      <a href="index.html" class="logoja">KurseOnline</a>
-      <nav>
-        <ul class="menyja">
-          <li><a href="index.html">Ballina</a></li>
-          <li><a href="kurset.html">Kurset</a></li>
-          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
-          <li><a href="login.html">Login</a></li>
-          <li><a href="register.html">Register</a></li>
-        </ul>
+
+  <header class="kryesori">
+    <div class="kontenieri nav-flex">
+      <a href="index.html" class="logo">Kurse<span>Online</span></a>
+      <nav class="menyja">
+        <a href="index.html" class="aktiv">Ballina</a>
+        <a href="kurset.html">Kurset</a>
+        <a href="rreth-nesh.html">Rreth Nesh</a>
+        <a href="login.html">Hyrje</a>
+        <a href="register.html" class="buton-nav">Regjistrohu</a>
       </nav>
     </div>
   </header>
 
-  <main class="kontenieri">
-    <section class="slideri">
-      <article class="slajdi aktiv">
-        <h1>Meso programim dhe zhvillim web</h1>
-        <p>Kurse praktike hap pas hapi per fillestare dhe studente.</p>
-      </article>
-      <article class="slajdi">
-        <h2>Bazat e Programimit</h2>
-        <p>Nderto faqe funksionale dhe responsive.</p>
-      </article>
-      <article class="slajdi">
-        <h2>Algoritme dhe logjike</h2>
-        <p>Kupto logjiken dhe strukturat e te dhenave.</p>
-      </article>
-      <button type="button" id="BtnPara">Para</button>
-      <button type="button" id="BtnMbrapa">Mbrapa</button>
+  <main>
+    <section class="hero">
+      <div class="kontenieri hero-flex">
+        <div class="hero-teksti">
+          <h1>Meso aftesi te reja ne teknologji nga shtepia</h1>
+          <p>Kurse praktike ne programim, dizajn ueb dhe baza te te dhenave, te pergatitura per studente dhe fillestare.</p>
+          <div class="hero-butonat">
+            <a href="kurset.html" class="buton">Shiko Kurset</a>
+            <a href="register.html" class="buton buton-dytesor">Fillo Tani</a>
+          </div>
+        </div>
+        <aside class="hero-kuti">
+          <h3>Pse Kurse Online?</h3>
+          <ul>
+            <li>Video mesime te qarta ne shqip</li>
+            <li>Projekte praktike pas çdo moduli</li>
+            <li>Certifikate ne perfundim te kursit</li>
+          </ul>
+        </aside>
+      </div>
     </section>
 
-    <section class="kartelat">
-      <article class="kartela">
-        <h3>Mesim i thjeshte</h3>
-        <p>Shpjegime te qarta dhe ushtrime praktike.</p>
-      </article>
-      <article class="kartela">
-        <h3>Qasje kudo</h3>
-        <p>Punon ne kompjuter, tablet dhe telefon.</p>
-      </article>
+    <section class="seksion">
+      <div class="kontenieri">
+        <h2 class="titull-seksioni">Kurset me te kerkuara</h2>
+        <div class="kartelat">
+          <article class="kartela">
+            <span class="etiketa">Web Development</span>
+            <h3>HTML5 & CSS3 nga Fillimi</h3>
+            <p>Nderto faqe moderne, semantike dhe te pershtatshme per çdo ekran.</p>
+            <div class="kartela-fundi">
+              <span>4 Jave</span>
+              <a href="kurset.html" class="link-detaje">Detajet →</a>
+            </div>
+          </article>
+
+          <article class="kartela">
+            <span class="etiketa">Programim</span>
+            <h3>Bazat e JavaScript</h3>
+            <p>Shto logjike, nderveprim dhe validim formularesh ne uebfaqet e tua.</p>
+            <div class="kartela-fundi">
+              <span>6 Jave</span>
+              <a href="kurset.html" class="link-detaje">Detajet →</a>
+            </div>
+          </article>
+
+          <article class="kartela">
+            <span class="etiketa">Software</span>
+            <h3>Programim i Orientuar ne Objekte (Java)</h3>
+            <p>Kupto klasat, objektet, trashegimine dhe strukturat e te dhenave.</p>
+            <div class="kartela-fundi">
+              <span>8 Jave</span>
+              <a href="kurset.html" class="link-detaje">Detajet →</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="fundi">
-    <div class="kontenieri">
-      <p>KurseOnline &copy; 2026</p>
+    <div class="kontenieri fundi-flex">
+      <p>&copy; 2026 Kurse Online. Te gjitha te drejtat e rezervuara.</p>
+      <p>Prishtine, Kosove | info@kurseonline.com</p>
     </div>
   </footer>
 
