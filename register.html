@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurse Online - Regjistrim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="kryesori">
+    <div class="kontenieri nav-flex">
+      <a href="index.html" class="logo">Kurse<span>Online</span></a>
+      <nav class="menyja">
+        <a href="index.html">Ballina</a>
+        <a href="kurset.html">Kurset</a>
+        <a href="rreth-nesh.html">Rreth Nesh</a>
+        <a href="login.html">Hyrje</a>
+        <a href="register.html" class="aktiv buton-nav">Regjistrohu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="krye-faqe">
+      <div class="kontenieri">
+        <h1>Krijo llogari te re</h1>
+        <p>Regjistrohu per te ndjekur kurset online.</p>
+      </div>
+    </section>
+
+    <section class="seksion">
+      <div class="kontenieri">
+        <article class="kartela">
+          <h2>Regjistrimi i perdoruesit</h2>
+          <form action="#" method="post">
+            <div>
+              <label for="emri-plot">Emri dhe mbiemri</label>
+              <input type="text" id="emri-plot" name="emri" placeholder="Emri Mbiemri" required>
+            </div>
+
+            <div>
+              <label for="email-regj">Email</label>
+              <input type="email" id="email-regj" name="email" placeholder="shembull@email.com" required>
+            </div>
+
+            <div>
+              <label for="fjalekalimi-regj">Fjalekalimi</label>
+              <input type="password" id="fjalekalimi-regj" name="fjalekalimi" placeholder="Minimum 6 karaktere" required>
+            </div>
+
+            <div>
+              <label for="konfirmo-fjalekalimin">Konfirmo fjalekalimin</label>
+              <input type="password" id="konfirmo-fjalekalimin" name="konfirmo_fjalekalimin" placeholder="Perserit fjalekalimin" required>
+            </div>
+
+            <button type="submit" class="buton">Regjistrohu</button>
+          </form>
+          <p>A ke tashme nje llogari? <a href="login.html" class="link-detaje">Kycuni ketu</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fundi">
+    <div class="kontenieri fundi-flex">
+      <p>&copy; 2026 Kurse Online. Te gjitha te drejtat e rezervuara.</p>
+      <p>Prishtine | info@kurseonline.com</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
