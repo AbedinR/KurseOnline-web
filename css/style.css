@@ -200,3 +200,28 @@ body {
   flex-wrap: wrap;
   gap: 12px;
 }
+
+@media (max-width: 768px) {
+  .nav-flex {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menyja {
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .menyja {
+    flex-direction: column;
+    width: 100%;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .menyja a {
+    width: 100%;
+  }
+}
